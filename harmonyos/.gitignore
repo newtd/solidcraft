@@ -1,0 +1,25 @@
+# build outputs
+build/
+entry/build/
+.hvigor/
+*.hap
+*.app
+*.har
+*.hsp
+
+# IDE / DevEco local state
+.deveco/
+.bitfun/
+.homegraph/
+.idea/
+.vscode/
+local.properties
+
+# local web build (fetched by scripts/fetch-web-assets.sh, ~300 MB unpacked)
+entry/src/main/resources/rawfile/web/
+
+# signing material
+*.p12
+*.p7b
+*.cer
+*.csr

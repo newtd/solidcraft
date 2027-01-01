@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "SolidCraft HarmonyOS web shell"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "SolidCraft in a HarmonyOS Web component"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "SolidCraft"
+    }
+  ]
+}
